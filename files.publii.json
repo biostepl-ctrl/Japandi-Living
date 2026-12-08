@@ -45,6 +45,16 @@
         "md5": "b29706dcde8c2d8ebf2d8d97bbb87701"
     },
     {
+        "path": "add-personality-and-vibrant-style-to-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/add-personality-and-vibrant-style-to-your-home/index.html",
+        "type": "file",
+        "md5": "2d0da74e3220a25ffe4539b8e5d85375"
+    },
+    {
         "path": "ash-wood-tables-natural-elegance-and-timeless-furniture-design",
         "type": "directory",
         "md5": false
@@ -137,7 +147,7 @@
     {
         "path": "/authors/henry-m-cooke/index.html",
         "type": "file",
-        "md5": "bb3118b17e551ccf74888a3ba383bff3"
+        "md5": "db2b3c0dfd6d428776aa90d2ac622fe7"
     },
     {
         "path": "authors/henry-m-cooke/page",
@@ -152,7 +162,7 @@
     {
         "path": "/authors/henry-m-cooke/page/2/index.html",
         "type": "file",
-        "md5": "dc4ece32f166e71bfa0dea5d7c033d42"
+        "md5": "36cf4cb0e7a65842e259232b3f59c73d"
     },
     {
         "path": "authors/henry-m-cooke/page/3",
@@ -162,7 +172,7 @@
     {
         "path": "/authors/henry-m-cooke/page/3/index.html",
         "type": "file",
-        "md5": "109df30e407fa79d114381b1cc65bfcc"
+        "md5": "33dc8119c287d9d8d087cb195977a281"
     },
     {
         "path": "bamboo-room-dividers-a-natural-way-to-create-stylish-and-functional-spaces",
@@ -175,6 +185,16 @@
         "md5": "913c61538028c4ff852e30c414e3508a"
     },
     {
+        "path": "bring-natural-texture-and-timeless-style-to-your-interior",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/bring-natural-texture-and-timeless-style-to-your-interior/index.html",
+        "type": "file",
+        "md5": "7907b3be6d036f091e9cc523174a3038"
+    },
+    {
         "path": "bringing-natural-elegance-and-simplicity-into-your-home",
         "type": "directory",
         "md5": false
@@ -182,7 +202,7 @@
     {
         "path": "/bringing-natural-elegance-and-simplicity-into-your-home/index.html",
         "type": "file",
-        "md5": "44d238ba0c7c59098ada16696ff9ad76"
+        "md5": "9bfab263c472f14509d9ccb4f2a6eca3"
     },
     {
         "path": "cane-webbing-panels-timeless-texture-for-modern-interior-design",
@@ -213,6 +233,16 @@
         "path": "/contact-us/index.html",
         "type": "file",
         "md5": "0d751348065179214f9d5f306a42e2c2"
+    },
+    {
+        "path": "create-a-cozy-and-timeless-interior-with-neutral-colors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/create-a-cozy-and-timeless-interior-with-neutral-colors/index.html",
+        "type": "file",
+        "md5": "3a63ccf6b54d8f94ed0660c79da1fff5"
     },
     {
         "path": "creating-a-calm-and-elegant-home-with-beautiful-neutral-colors",
@@ -262,7 +292,7 @@
     {
         "path": "/creating-peaceful-and-functional-interiors-inspired-by-japanese-design/index.html",
         "type": "file",
-        "md5": "b873b6b82797baf12c519acff9e3bf67"
+        "md5": "11112eb6a9e40132c6ee224fc2562442"
     },
     {
         "path": "embracing-natural-beauty-creating-a-calm-and-timeless-home-through-thoughtful-interior-design",
@@ -287,17 +317,17 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "1fd488efab40635be0071222159554ae"
+        "md5": "777b7e9592d328d2dda6da56c1596dc5"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "e1b9dcaa30ff691ed670922a3288cca1"
+        "md5": "7b9a10c0e0be420e8a1a4c87e67f537a"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "d20b7841377d4259a9972d3ac278503c"
+        "md5": "72c87fdf085367982d2d763e821f0749"
     },
     {
         "path": "low-profile-furniture-creating-calm-and-spacious-interiors",
@@ -1895,6 +1925,231 @@
         "md5": "a867c03062353040dc4a5fc6376112f3"
     },
     {
+        "path": "media/posts/31",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/31/images-2026-12-08T214501.006.jpg",
+        "type": "file",
+        "md5": "0432fe476e8be08d706dcbbebe23163f"
+    },
+    {
+        "path": "/media/posts/31/images-2026-12-08T214506.988.jpg",
+        "type": "file",
+        "md5": "a3b4e0abf36ad43b9fa8378734f6abf6"
+    },
+    {
+        "path": "media/posts/31/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-2xl.jpg",
+        "type": "file",
+        "md5": "40b999d63806ac984377a0e491c1267b"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-lg.jpg",
+        "type": "file",
+        "md5": "40b999d63806ac984377a0e491c1267b"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-md.jpg",
+        "type": "file",
+        "md5": "40b999d63806ac984377a0e491c1267b"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-sm.jpg",
+        "type": "file",
+        "md5": "e36e7c0ddb37262821407c980f209be5"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-sm2.jpg",
+        "type": "file",
+        "md5": "620fc52a98919b99155cea97f8ad5686"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-xl.jpg",
+        "type": "file",
+        "md5": "40b999d63806ac984377a0e491c1267b"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214501.006-xs.jpg",
+        "type": "file",
+        "md5": "77dd8e51989f74adee15b34c3cb48709"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214506.988-lg.jpg",
+        "type": "file",
+        "md5": "11f78181d04fc4371bf58690ab2806d0"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214506.988-md.jpg",
+        "type": "file",
+        "md5": "11f78181d04fc4371bf58690ab2806d0"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214506.988-sm.jpg",
+        "type": "file",
+        "md5": "11f78181d04fc4371bf58690ab2806d0"
+    },
+    {
+        "path": "/media/posts/31/responsive/images-2026-12-08T214506.988-xs.jpg",
+        "type": "file",
+        "md5": "bb1c55af19bc4d80d00ed3e01c75ea89"
+    },
+    {
+        "path": "media/posts/32",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/32/images-2026-12-08T214857.151-2.jpg",
+        "type": "file",
+        "md5": "7d93b117233fffc77f02f9670e1092cf"
+    },
+    {
+        "path": "/media/posts/32/images-2026-12-08T214857.151.jpg",
+        "type": "file",
+        "md5": "7d93b117233fffc77f02f9670e1092cf"
+    },
+    {
+        "path": "media/posts/32/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-2-lg.jpg",
+        "type": "file",
+        "md5": "fefde22c9dc1c90c5b1f731e25260a1b"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-2-md.jpg",
+        "type": "file",
+        "md5": "fefde22c9dc1c90c5b1f731e25260a1b"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-2-sm.jpg",
+        "type": "file",
+        "md5": "11d9695219f5fd2527ff82dca86fa084"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-2-xs.jpg",
+        "type": "file",
+        "md5": "0d7fc0449dc476d4c0b66303b4dccf97"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-2xl.jpg",
+        "type": "file",
+        "md5": "fefde22c9dc1c90c5b1f731e25260a1b"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-lg.jpg",
+        "type": "file",
+        "md5": "fefde22c9dc1c90c5b1f731e25260a1b"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-md.jpg",
+        "type": "file",
+        "md5": "fefde22c9dc1c90c5b1f731e25260a1b"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-sm.jpg",
+        "type": "file",
+        "md5": "11d9695219f5fd2527ff82dca86fa084"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-sm2.jpg",
+        "type": "file",
+        "md5": "0c50ed9e9c90c0db003b4f232d9c8d08"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-xl.jpg",
+        "type": "file",
+        "md5": "fefde22c9dc1c90c5b1f731e25260a1b"
+    },
+    {
+        "path": "/media/posts/32/responsive/images-2026-12-08T214857.151-xs.jpg",
+        "type": "file",
+        "md5": "0d7fc0449dc476d4c0b66303b4dccf97"
+    },
+    {
+        "path": "media/posts/33",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/33/images-2026-12-08T215235.032.jpg",
+        "type": "file",
+        "md5": "f86d4c40d2f80e8818b0a16527ec877e"
+    },
+    {
+        "path": "/media/posts/33/images-2026-12-08T215239.650.jpg",
+        "type": "file",
+        "md5": "e79cc49b7ab87afd7bba894665bef5b3"
+    },
+    {
+        "path": "media/posts/33/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-2xl.jpg",
+        "type": "file",
+        "md5": "7260c08e95b7897d36469fcd9badabce"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-lg.jpg",
+        "type": "file",
+        "md5": "7260c08e95b7897d36469fcd9badabce"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-md.jpg",
+        "type": "file",
+        "md5": "7260c08e95b7897d36469fcd9badabce"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-sm.jpg",
+        "type": "file",
+        "md5": "7260c08e95b7897d36469fcd9badabce"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-sm2.jpg",
+        "type": "file",
+        "md5": "1936e47eb55f021df9f15f6b9e98a66f"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-xl.jpg",
+        "type": "file",
+        "md5": "7260c08e95b7897d36469fcd9badabce"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215235.032-xs.jpg",
+        "type": "file",
+        "md5": "b205342404d2afbe2dabe64818cb5a26"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215239.650-lg.jpg",
+        "type": "file",
+        "md5": "5f964ff4aee16d3c7ac9b94e7a1e5b41"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215239.650-md.jpg",
+        "type": "file",
+        "md5": "5f964ff4aee16d3c7ac9b94e7a1e5b41"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215239.650-sm.jpg",
+        "type": "file",
+        "md5": "5f964ff4aee16d3c7ac9b94e7a1e5b41"
+    },
+    {
+        "path": "/media/posts/33/responsive/images-2026-12-08T215239.650-xs.jpg",
+        "type": "file",
+        "md5": "5f964ff4aee16d3c7ac9b94e7a1e5b41"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -2417,7 +2672,7 @@
     {
         "path": "/natural-textures-and-timeless-details-in-modern-interior-design/index.html",
         "type": "file",
-        "md5": "157cc08e0a5d4f98319c8ca44c8154de"
+        "md5": "287771ef99b363c2b3545fe942c396b1"
     },
     {
         "path": "natural-ways-to-create-privacy-and-style-in-modern-living-spaces",
@@ -2437,7 +2692,7 @@
     {
         "path": "/off-white-tones-creating-bright-elegant-and-timeless-interiors/index.html",
         "type": "file",
-        "md5": "8558b6eb638d274a38075179872b20a6"
+        "md5": "df9f5d43c43113a56911538c59194846"
     },
     {
         "path": "off-white-tones-creating-calm-elegant-and-timeless-interiors",
@@ -2447,7 +2702,7 @@
     {
         "path": "/off-white-tones-creating-calm-elegant-and-timeless-interiors/index.html",
         "type": "file",
-        "md5": "afd4fd8f1985aa69747057d3afa4324f"
+        "md5": "03b826650aa5de227999a016a71d1e2d"
     },
     {
         "path": "page",
@@ -2462,7 +2717,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "ce942788390d44867189106dec96dbfa"
+        "md5": "d646bf32a79e3199c02ac7c756860d15"
     },
     {
         "path": "page/3",
@@ -2472,7 +2727,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "dc92e462168c480aa101717d9c173b74"
+        "md5": "bf5f5dd91bd5aa83befbeeeee76f8dbe"
     },
     {
         "path": "platform-beds-creating-a-calm-and-contemporary-bedroom-retreat",
@@ -2502,7 +2757,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "fc38dea346ac5b32440163d579ab294c"
+        "md5": "03070b3c03e94d76f5107a41c4779429"
     },
     {
         "path": "sitemap.xsl",
@@ -2562,7 +2817,7 @@
     {
         "path": "/tags/cane-webbing-panels/index.html",
         "type": "file",
-        "md5": "028652124c3322ddb21e67507e577ada"
+        "md5": "864a0586c78203c035e16ccc412cfbb5"
     },
     {
         "path": "tags/clean-wooden-lines",
@@ -2572,12 +2827,12 @@
     {
         "path": "/tags/clean-wooden-lines/index.html",
         "type": "file",
-        "md5": "bdf437be5bd9ada9b045d8fa16579942"
+        "md5": "a2a9d4fd506163e734604ddcf30bbdc6"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "58efce9dd38850bea253a59a2d03cc97"
+        "md5": "b1ccda39886f0059ae237a5a13904091"
     },
     {
         "path": "tags/japandi-interior-style",
@@ -2587,7 +2842,7 @@
     {
         "path": "/tags/japandi-interior-style/index.html",
         "type": "file",
-        "md5": "ceb68f425d3a8240fbaaf4d9debb973e"
+        "md5": "f356fda5be539ff235b40317d01950dd"
     },
     {
         "path": "tags/low-profile-furniture",
@@ -2627,7 +2882,7 @@
     {
         "path": "/tags/neutral-color-palettes/index.html",
         "type": "file",
-        "md5": "bed2c494b7883b495ae96ba9a62a15ce"
+        "md5": "8526f4f52b86733ba4f995289c780bcd"
     },
     {
         "path": "tags/off-white-tones",
@@ -2687,7 +2942,7 @@
     {
         "path": "/tags/warm-beiges/index.html",
         "type": "file",
-        "md5": "a2215c5782268adee591e31b37ccd007"
+        "md5": "d7e11729404a14bca12396ae0072c589"
     },
     {
         "path": "tags/zen-bedroom-design",
