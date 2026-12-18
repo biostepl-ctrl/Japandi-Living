@@ -2,7 +2,7 @@
     {
         "path": "404.html",
         "type": "file",
-        "md5": "1947591c6935914b29c2984ae8aeb428"
+        "md5": "1f7c543835bfd5486f3207960d118d74"
     },
     {
         "path": "a-natural-touch-for-stylish-and-modern-interiors",
@@ -12,7 +12,7 @@
     {
         "path": "/a-natural-touch-for-stylish-and-modern-interiors/index.html",
         "type": "file",
-        "md5": "8f7033167179380e81d1dd3269607b23"
+        "md5": "126d5e88a21d1211c36ac4b1513b5564"
     },
     {
         "path": "a-stylish-approach-to-modern-and-minimalist-interiors",
@@ -22,7 +22,7 @@
     {
         "path": "/a-stylish-approach-to-modern-and-minimalist-interiors/index.html",
         "type": "file",
-        "md5": "7ec170861bb263e563515387d6c48e0d"
+        "md5": "85937fbc884c30858a8a1e935a396a1e"
     },
     {
         "path": "a-timeless-addition-to-elegant-and-modern-interiors",
@@ -32,7 +32,7 @@
     {
         "path": "/a-timeless-addition-to-elegant-and-modern-interiors/index.html",
         "type": "file",
-        "md5": "c7a5b9bb86049383f89cfe7b73f055e5"
+        "md5": "aecc7a682178f173887d71598fe95ee9"
     },
     {
         "path": "about-us",
@@ -42,7 +42,7 @@
     {
         "path": "/about-us/index.html",
         "type": "file",
-        "md5": "b29706dcde8c2d8ebf2d8d97bbb87701"
+        "md5": "735f09a2fe52ed354dedf598a11138ee"
     },
     {
         "path": "add-personality-and-vibrant-style-to-your-home",
@@ -52,7 +52,7 @@
     {
         "path": "/add-personality-and-vibrant-style-to-your-home/index.html",
         "type": "file",
-        "md5": "2d0da74e3220a25ffe4539b8e5d85375"
+        "md5": "b2d73996dae95b86631851a72f71ff81"
     },
     {
         "path": "ash-wood-tables-natural-elegance-and-timeless-furniture-design",
@@ -62,7 +62,7 @@
     {
         "path": "/ash-wood-tables-natural-elegance-and-timeless-furniture-design/index.html",
         "type": "file",
-        "md5": "dcc124eec124c0785ba32cbcc1c637f2"
+        "md5": "8e1efda7055338263c59c9f4d6016b56"
     },
     {
         "path": "assets",
@@ -147,7 +147,7 @@
     {
         "path": "/authors/henry-m-cooke/index.html",
         "type": "file",
-        "md5": "cfeca763838209b1faa4f6642995a12e"
+        "md5": "0199d595018dd3470fcc2d28f0690b33"
     },
     {
         "path": "authors/henry-m-cooke/page",
@@ -162,7 +162,7 @@
     {
         "path": "/authors/henry-m-cooke/page/2/index.html",
         "type": "file",
-        "md5": "445daff92137f9b749c1a52a5bfd8c92"
+        "md5": "06d6f4d0b17287fd6738e33f17ad09fb"
     },
     {
         "path": "authors/henry-m-cooke/page/3",
@@ -172,7 +172,17 @@
     {
         "path": "/authors/henry-m-cooke/page/3/index.html",
         "type": "file",
-        "md5": "7e2cc46d3b47454f4849a14d59e07926"
+        "md5": "64e51fc3118249ee0a58c9431dec4044"
+    },
+    {
+        "path": "authors/henry-m-cooke/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/henry-m-cooke/page/4/index.html",
+        "type": "file",
+        "md5": "95832311a0c0b0a7da0504d9f64f3d7d"
     },
     {
         "path": "bamboo-room-dividers-a-natural-way-to-create-stylish-and-functional-spaces",
@@ -182,7 +192,7 @@
     {
         "path": "/bamboo-room-dividers-a-natural-way-to-create-stylish-and-functional-spaces/index.html",
         "type": "file",
-        "md5": "8d3da4041884b632dcca3b15bf088d74"
+        "md5": "08cc1e0b7bfb47884dc89c746a5636f4"
     },
     {
         "path": "bring-natural-texture-and-timeless-style-to-your-interior",
@@ -192,7 +202,7 @@
     {
         "path": "/bring-natural-texture-and-timeless-style-to-your-interior/index.html",
         "type": "file",
-        "md5": "f4cc65f126da01b15df9cda560b606d0"
+        "md5": "2e262a7f01bb9d7a484675326efcce9e"
     },
     {
         "path": "bringing-natural-beauty-and-lasting-quality-into-modern-interiors",
@@ -202,7 +212,7 @@
     {
         "path": "/bringing-natural-beauty-and-lasting-quality-into-modern-interiors/index.html",
         "type": "file",
-        "md5": "8ed1ce09f42ddd0b33f37d2a8c24478d"
+        "md5": "e2609cf326746c3a0c640e73c5619555"
     },
     {
         "path": "bringing-natural-elegance-and-simplicity-into-your-home",
@@ -212,7 +222,7 @@
     {
         "path": "/bringing-natural-elegance-and-simplicity-into-your-home/index.html",
         "type": "file",
-        "md5": "9bfab263c472f14509d9ccb4f2a6eca3"
+        "md5": "b06743107b6f2b94f8c9d22acdd0f910"
     },
     {
         "path": "cane-webbing-panels-timeless-texture-for-modern-interior-design",
@@ -222,7 +232,17 @@
     {
         "path": "/cane-webbing-panels-timeless-texture-for-modern-interior-design/index.html",
         "type": "file",
-        "md5": "0c2496a697ca764016b2bc88d4bb1cd5"
+        "md5": "a11c979cb4e7117ffd4db69f75388fa9"
+    },
+    {
+        "path": "character-and-warm-lighting-to-modern-interiors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/character-and-warm-lighting-to-modern-interiors/index.html",
+        "type": "file",
+        "md5": "c6ebbfddccf8c342dddb47e21e500da0"
     },
     {
         "path": "clean-wooden-lines-bringing-natural-elegance-to-modern-interiors",
@@ -232,7 +252,7 @@
     {
         "path": "/clean-wooden-lines-bringing-natural-elegance-to-modern-interiors/index.html",
         "type": "file",
-        "md5": "2556f0791c1a798de7e903263d449758"
+        "md5": "c6c0261cca04253ef40ad9c631a8d704"
     },
     {
         "path": "contact-us",
@@ -242,7 +262,7 @@
     {
         "path": "/contact-us/index.html",
         "type": "file",
-        "md5": "0d751348065179214f9d5f306a42e2c2"
+        "md5": "133c55f85736321bfb7c81b782518ca8"
     },
     {
         "path": "create-a-cozy-and-timeless-interior-with-neutral-colors",
@@ -252,7 +272,7 @@
     {
         "path": "/create-a-cozy-and-timeless-interior-with-neutral-colors/index.html",
         "type": "file",
-        "md5": "3a63ccf6b54d8f94ed0660c79da1fff5"
+        "md5": "6c60fc11852f663b5cdccafd534735ba"
     },
     {
         "path": "creating-a-calm-and-elegant-home-with-beautiful-neutral-colors",
@@ -262,7 +282,7 @@
     {
         "path": "/creating-a-calm-and-elegant-home-with-beautiful-neutral-colors/index.html",
         "type": "file",
-        "md5": "2fda0296fc0013ba40ea72b6cfae00dd"
+        "md5": "a54fd426ddb85c62b7e0aaecb434cd9b"
     },
     {
         "path": "creating-a-cozy-and-timeless-home-with-natural-interior-colors",
@@ -272,7 +292,7 @@
     {
         "path": "/creating-a-cozy-and-timeless-home-with-natural-interior-colors/index.html",
         "type": "file",
-        "md5": "4ba22bce73286bec700a65ac6909b20f"
+        "md5": "66a97e8f27413d6d16ad6aff1f186b8f"
     },
     {
         "path": "creating-a-peaceful-home-through-natural-beauty",
@@ -282,7 +302,7 @@
     {
         "path": "/creating-a-peaceful-home-through-natural-beauty/index.html",
         "type": "file",
-        "md5": "8dd16b85644074e0eef34d4aa1df9df5"
+        "md5": "60b8688260403f6203bc30538a093b6b"
     },
     {
         "path": "creating-calm-elegant-and-timeless-interior-spaces",
@@ -292,7 +312,7 @@
     {
         "path": "/creating-calm-elegant-and-timeless-interior-spaces/index.html",
         "type": "file",
-        "md5": "cd79bdf5010bab6073d2d264411b7aa0"
+        "md5": "05704004bd00b4ae41fbaa6844e8c0c8"
     },
     {
         "path": "creating-elegant-and-timeless-interiors-with-neutral-color-palettes",
@@ -302,7 +322,7 @@
     {
         "path": "/creating-elegant-and-timeless-interiors-with-neutral-color-palettes/index.html",
         "type": "file",
-        "md5": "3483c7140186dec7534bb6da3110f70b"
+        "md5": "6ce4e2a4f5869d75eee615c1c80dd4aa"
     },
     {
         "path": "creating-peaceful-and-functional-interiors-inspired-by-japanese-design",
@@ -312,7 +332,7 @@
     {
         "path": "/creating-peaceful-and-functional-interiors-inspired-by-japanese-design/index.html",
         "type": "file",
-        "md5": "11112eb6a9e40132c6ee224fc2562442"
+        "md5": "2cbbf69e504905659e72f7d08170d554"
     },
     {
         "path": "creating-spacious-modern-and-comfortable-interiors",
@@ -322,7 +342,7 @@
     {
         "path": "/creating-spacious-modern-and-comfortable-interiors/index.html",
         "type": "file",
-        "md5": "4e64708466d1ae7dd2bdacd9f11a4fa7"
+        "md5": "73672bbe6ce30be7051aadf610aecebe"
     },
     {
         "path": "embracing-natural-beauty-creating-a-calm-and-timeless-home-through-thoughtful-interior-design",
@@ -332,7 +352,7 @@
     {
         "path": "/embracing-natural-beauty-creating-a-calm-and-timeless-home-through-thoughtful-interior-design/index.html",
         "type": "file",
-        "md5": "0914f2a248abe13eb27328f94769d901"
+        "md5": "7f281e76330032e3b03d432da218fb01"
     },
     {
         "path": "embracing-natural-beauty-through-thoughtful-interior-design",
@@ -342,22 +362,22 @@
     {
         "path": "/embracing-natural-beauty-through-thoughtful-interior-design/index.html",
         "type": "file",
-        "md5": "0d54c03e06993997ad8cb5d0090a9ff9"
+        "md5": "b9c7d0761286f76a81bd19effd1f51ce"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "a0b2acf12c65e9410af283470080e5da"
+        "md5": "73272ea9a410a6c02cf52378397c01c0"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "59deff25227aad51cf8a6f2c25d70297"
+        "md5": "6953054815d4961bdc68f942a37e0491"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "33448fcdcdccfc9984436381cb9ec294"
+        "md5": "087e43641f5b48e01a2e5eb49deb4fb0"
     },
     {
         "path": "low-profile-furniture-creating-calm-and-spacious-interiors",
@@ -367,7 +387,7 @@
     {
         "path": "/low-profile-furniture-creating-calm-and-spacious-interiors/index.html",
         "type": "file",
-        "md5": "18790e340488301ceeb4e467bb7f6b26"
+        "md5": "bbd5aefd0ccccde4026e2529c4eacc01"
     },
     {
         "path": "media",
@@ -2405,6 +2425,81 @@
         "md5": "4d090aa9237eea7c844d6e650f43f7d7"
     },
     {
+        "path": "media/posts/37",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/images-2026-12-14T212531.971.jpg",
+        "type": "file",
+        "md5": "e7948fb9de5edb9b5e6eca2216b84c2d"
+    },
+    {
+        "path": "/media/posts/37/images-2026-12-14T212807.417.jpg",
+        "type": "file",
+        "md5": "c53d2db6b82d78ac504c12c5ace82930"
+    },
+    {
+        "path": "media/posts/37/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-2xl.jpg",
+        "type": "file",
+        "md5": "4c515eeacf380dbadc2eca9616fcf4ae"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-lg.jpg",
+        "type": "file",
+        "md5": "4c515eeacf380dbadc2eca9616fcf4ae"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-md.jpg",
+        "type": "file",
+        "md5": "4c515eeacf380dbadc2eca9616fcf4ae"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-sm.jpg",
+        "type": "file",
+        "md5": "4c515eeacf380dbadc2eca9616fcf4ae"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-sm2.jpg",
+        "type": "file",
+        "md5": "74163309134f88ff0930cf49ee300df3"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-xl.jpg",
+        "type": "file",
+        "md5": "4c515eeacf380dbadc2eca9616fcf4ae"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212531.971-xs.jpg",
+        "type": "file",
+        "md5": "7b2c7147ea1a997a08b7b68ceced4a0a"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212807.417-lg.jpg",
+        "type": "file",
+        "md5": "d4b597fdcef9fa1b054c707f55aaa491"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212807.417-md.jpg",
+        "type": "file",
+        "md5": "d4b597fdcef9fa1b054c707f55aaa491"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212807.417-sm.jpg",
+        "type": "file",
+        "md5": "d4b597fdcef9fa1b054c707f55aaa491"
+    },
+    {
+        "path": "/media/posts/37/responsive/images-2026-12-14T212807.417-xs.jpg",
+        "type": "file",
+        "md5": "ac7385383d17113bcd7a13726aca30b7"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -2907,7 +3002,7 @@
     {
         "path": "/minimalist-bedside-tables-simple-designs-for-a-peaceful-and-stylish-bedroom/index.html",
         "type": "file",
-        "md5": "32eb0e66beaa0074276563888982af5e"
+        "md5": "c57d4d9e2a0fa3ce2a3d519c822e9542"
     },
     {
         "path": "natural-materials-and-their-role-in-modern-interior-design",
@@ -2917,7 +3012,7 @@
     {
         "path": "/natural-materials-and-their-role-in-modern-interior-design/index.html",
         "type": "file",
-        "md5": "cff2111c9a71501d8e2b2f6a6a4efbd8"
+        "md5": "92d9be21a8e5c1f02ea0629a221af226"
     },
     {
         "path": "natural-textures-and-timeless-details-in-modern-interior-design",
@@ -2927,7 +3022,7 @@
     {
         "path": "/natural-textures-and-timeless-details-in-modern-interior-design/index.html",
         "type": "file",
-        "md5": "287771ef99b363c2b3545fe942c396b1"
+        "md5": "8484089afa2bfe480cc81c502d9d4cbb"
     },
     {
         "path": "natural-ways-to-create-privacy-and-style-in-modern-living-spaces",
@@ -2937,7 +3032,7 @@
     {
         "path": "/natural-ways-to-create-privacy-and-style-in-modern-living-spaces/index.html",
         "type": "file",
-        "md5": "18eb4b9c951146592c2c55c3b4106922"
+        "md5": "583a63e61d57c4ab3d7914dc9b0de3d4"
     },
     {
         "path": "off-white-tones-creating-bright-elegant-and-timeless-interiors",
@@ -2947,7 +3042,7 @@
     {
         "path": "/off-white-tones-creating-bright-elegant-and-timeless-interiors/index.html",
         "type": "file",
-        "md5": "df9f5d43c43113a56911538c59194846"
+        "md5": "c7c84032ae711c6fe65ff6e289943510"
     },
     {
         "path": "off-white-tones-creating-calm-elegant-and-timeless-interiors",
@@ -2957,7 +3052,7 @@
     {
         "path": "/off-white-tones-creating-calm-elegant-and-timeless-interiors/index.html",
         "type": "file",
-        "md5": "03b826650aa5de227999a016a71d1e2d"
+        "md5": "db24c9b117ed7178487b284e65213afc"
     },
     {
         "path": "page",
@@ -2972,7 +3067,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "a7d11f2ffbd74c1b43fccc2ae92005fd"
+        "md5": "b5c05604c276748b30c4645a23258f53"
     },
     {
         "path": "page/3",
@@ -2982,7 +3077,17 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "53ef2ce78e4edc9550f27b676a6adc7d"
+        "md5": "3a6861e61f27139e5303ffadbed8e6b3"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "7efaef1e871e7b92c201aff583f0f2db"
     },
     {
         "path": "platform-beds-creating-a-calm-and-contemporary-bedroom-retreat",
@@ -2992,7 +3097,7 @@
     {
         "path": "/platform-beds-creating-a-calm-and-contemporary-bedroom-retreat/index.html",
         "type": "file",
-        "md5": "3c9806de7da2d29366303ffc2e906557"
+        "md5": "a60332d1fd7bea38b76e6f2df3045bb0"
     },
     {
         "path": "privacy-policy",
@@ -3002,7 +3107,7 @@
     {
         "path": "/privacy-policy/index.html",
         "type": "file",
-        "md5": "27a109aeaaa3d2f52703fdc682290c0c"
+        "md5": "16f63ea01837f5d0d1655125d51ae160"
     },
     {
         "path": "robots.txt",
@@ -3012,7 +3117,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "edfabe2f441181e2d91f63dce3ecc293"
+        "md5": "334980f86472ef664ddb5d3c6f080ebe"
     },
     {
         "path": "sitemap.xsl",
@@ -3027,7 +3132,7 @@
     {
         "path": "/soft-grays-creating-elegant-and-serene-spaces-with-timeless-color/index.html",
         "type": "file",
-        "md5": "7107afa385c22f15783b4d9a1357b660"
+        "md5": "461b26aab7b1f5ba194837b893c8e9d2"
     },
     {
         "path": "spacious-and-harmonious-interiors-through-thoughtful-furniture-choices",
@@ -3037,7 +3142,7 @@
     {
         "path": "/spacious-and-harmonious-interiors-through-thoughtful-furniture-choices/index.html",
         "type": "file",
-        "md5": "2dd8dfbd497e59b417e308d64a2616b0"
+        "md5": "9b76ce51c8b607a2e5b1081612db2bf9"
     },
     {
         "path": "tags",
@@ -3052,7 +3157,7 @@
     {
         "path": "/tags/ash-wood-tables/index.html",
         "type": "file",
-        "md5": "59a7b610b3bcf118c251e6f63f7af179"
+        "md5": "ca411b248585ced3daf16ce1983b2d32"
     },
     {
         "path": "tags/bamboo-room-dividers",
@@ -3062,7 +3167,7 @@
     {
         "path": "/tags/bamboo-room-dividers/index.html",
         "type": "file",
-        "md5": "a9e9c723ecd37e76f2d96e956b99872e"
+        "md5": "780e526e74a9e9f04d5d0474366ae4f2"
     },
     {
         "path": "tags/cane-webbing-panels",
@@ -3072,7 +3177,7 @@
     {
         "path": "/tags/cane-webbing-panels/index.html",
         "type": "file",
-        "md5": "864a0586c78203c035e16ccc412cfbb5"
+        "md5": "2add6dda30818ee4bda8f4605d61652a"
     },
     {
         "path": "tags/clean-wooden-lines",
@@ -3082,12 +3187,12 @@
     {
         "path": "/tags/clean-wooden-lines/index.html",
         "type": "file",
-        "md5": "a2a9d4fd506163e734604ddcf30bbdc6"
+        "md5": "5c65a6b424a3bf93127a62e94af51c7b"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "5c5187cf8094ddb023c77ca5521157b6"
+        "md5": "6495abed82a849ce662050982345ca75"
     },
     {
         "path": "tags/japandi-interior-style",
@@ -3097,7 +3202,7 @@
     {
         "path": "/tags/japandi-interior-style/index.html",
         "type": "file",
-        "md5": "0e8ba0ad188b473f4703f4cb6e76bfa6"
+        "md5": "b2c4031d336958c61bc8424d2598fa5c"
     },
     {
         "path": "tags/low-profile-furniture",
@@ -3107,7 +3212,7 @@
     {
         "path": "/tags/low-profile-furniture/index.html",
         "type": "file",
-        "md5": "c1d23286078c3d4af18c7411668e4307"
+        "md5": "2921785b783c10edf53621d28506bdc1"
     },
     {
         "path": "tags/minimalist-bedside-tables",
@@ -3117,7 +3222,7 @@
     {
         "path": "/tags/minimalist-bedside-tables/index.html",
         "type": "file",
-        "md5": "570a1d5564819adaa8efaf200d57c129"
+        "md5": "3d030166c4fdd79ca5c15a92c1d53d40"
     },
     {
         "path": "tags/natural-materials-and-bamboo",
@@ -3127,7 +3232,7 @@
     {
         "path": "/tags/natural-materials-and-bamboo/index.html",
         "type": "file",
-        "md5": "73f12adad4861fa1b093b1e0623e4251"
+        "md5": "9f2a5537024bbe118b25de4094eb6c76"
     },
     {
         "path": "tags/neutral-color-palettes",
@@ -3137,7 +3242,7 @@
     {
         "path": "/tags/neutral-color-palettes/index.html",
         "type": "file",
-        "md5": "9e9786430c1bfcfbdd9e0c7d0219c56a"
+        "md5": "6285215751ea20ad40114c2278a75f1c"
     },
     {
         "path": "tags/off-white-tones",
@@ -3147,7 +3252,7 @@
     {
         "path": "/tags/off-white-tones/index.html",
         "type": "file",
-        "md5": "65e60aa9ca72a7ab6b38cef731a4abe9"
+        "md5": "8f37176dedf496fd6002dc3d03eb1b66"
     },
     {
         "path": "tags/platform-beds",
@@ -3157,7 +3262,7 @@
     {
         "path": "/tags/platform-beds/index.html",
         "type": "file",
-        "md5": "d1eeed545bb99718a636910f1ba003be"
+        "md5": "a0deef706732ac4bba55e6eee9e844d2"
     },
     {
         "path": "tags/soft-grays",
@@ -3167,7 +3272,7 @@
     {
         "path": "/tags/soft-grays/index.html",
         "type": "file",
-        "md5": "9de88c5c40d3e746313f9faf422fcd66"
+        "md5": "5c76c70ab99818fc66fcd3c1951894f5"
     },
     {
         "path": "tags/tatami-mats",
@@ -3177,7 +3282,7 @@
     {
         "path": "/tags/tatami-mats/index.html",
         "type": "file",
-        "md5": "cfc4907ba3a0a307810ddca5837df5af"
+        "md5": "fb923363bc93f67fc410a657e2a2c952"
     },
     {
         "path": "tags/wabi-sabi-aesthetics",
@@ -3187,7 +3292,7 @@
     {
         "path": "/tags/wabi-sabi-aesthetics/index.html",
         "type": "file",
-        "md5": "7f17f166661932cbc1de58a04490a30d"
+        "md5": "db30a5480ba4b42b8181dca580ca494b"
     },
     {
         "path": "tags/warm-beiges",
@@ -3197,7 +3302,7 @@
     {
         "path": "/tags/warm-beiges/index.html",
         "type": "file",
-        "md5": "d7e11729404a14bca12396ae0072c589"
+        "md5": "1f5db72e41f56bb61f592fe0d46e6e71"
     },
     {
         "path": "tags/zen-bedroom-design",
@@ -3207,7 +3312,7 @@
     {
         "path": "/tags/zen-bedroom-design/index.html",
         "type": "file",
-        "md5": "87fb56040ebb11d03ec2c9ee4cb01927"
+        "md5": "98c7c83be5422b7d5b5e41bf1f69a7d3"
     },
     {
         "path": "tatami-mats-bringing-japanese-simplicity-and-natural-comfort-into-your-home",
@@ -3217,7 +3322,7 @@
     {
         "path": "/tatami-mats-bringing-japanese-simplicity-and-natural-comfort-into-your-home/index.html",
         "type": "file",
-        "md5": "4b63b6565299b9b51b979f5f8b009710"
+        "md5": "aab29ab2815ece29fd5e45e2225d4a92"
     },
     {
         "path": "warm-beiges-creating-cozy-and-timeless-interiors",
@@ -3227,6 +3332,6 @@
     {
         "path": "/warm-beiges-creating-cozy-and-timeless-interiors/index.html",
         "type": "file",
-        "md5": "04ae9f129796106dec793cef4192eaa5"
+        "md5": "2443627d2591f6494bff0bf5c1cd65fd"
     }
 ]
